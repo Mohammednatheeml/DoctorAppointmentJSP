@@ -9,7 +9,6 @@
 </head>
 <body>
 <a href="Adminlogin.jsp" class="btn btn-warning">Home</a>
-<a href="displaybooking" class="btn btn-warning">Back</a>
 
 <form method="post" action="Addappoinment"  class="container border border-warning mt-3 p-3 rounded-2 " style="width: 350px">
 <p class="h4 text-center">Add Doctor Appointment</p>
