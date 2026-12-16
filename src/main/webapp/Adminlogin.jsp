@@ -26,6 +26,7 @@
 <input class="form-control mt-2" type="text" placeholder="Enter your password" name="password" required>
 
 <button class="btn btn-primary text-white w-100 mt-2 btn-outline-success" type="submit">Login</button>
+<p class="text-center mt-2">Do not have an account?<a href="AdminRegister.jsp" class ="btn btn-warning">Sign up</a>
 </form>
 </div>
 </div>
