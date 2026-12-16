@@ -25,8 +25,7 @@
 </tr>
 <%ArrayList<Patientmodel>  displaydata=(ArrayList<Patientmodel>) request.getAttribute("display"); %>
 
-<%for(Patientmodel displaydatas:displaydata) {%>
-<tr>
+
 <td><%=displaydatas.getToken() %></td>
 <td><%=displaydatas.getPatientname() %></td>
 <td><%=displaydatas.getAge() %></td>
