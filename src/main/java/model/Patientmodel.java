@@ -22,6 +22,18 @@ public class Patientmodel {
 		this.timing = timing;
 	}
 	
+	//Test Question
+	public Patientmodel(int token, String patientname, byte age, long phoneno, String problem, String doctorname,
+			String timing) {
+		this.token = token;
+		this.patientname = patientname;
+		this.age = age;
+		this.phoneno = phoneno;
+		this.problem = problem;
+		this.doctorname = doctorname;
+		this.timing = timing;
+	}
+	
 	// new constructor
 	public Patientmodel(int token, int newtoken, String patientname, byte age, long phoneno, String problem,
 			String doctorname, String timing) {

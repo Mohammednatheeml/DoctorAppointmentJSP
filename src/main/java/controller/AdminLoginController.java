@@ -13,16 +13,17 @@ import service.AdminService;
 
 @WebServlet("/login")
 public class AdminLoginController extends HttpServlet{
-	Adminmodel adminmodel= new Adminmodel();
+	
 	@Override
 	public void doPost(HttpServletRequest request,HttpServletResponse response) throws IOException {
 		String id=request.getParameter("id");
 		String password= request.getParameter("password");
-		
+		Adminmodel adminmodel= new Adminmodel();
 		adminmodel.setStaffid(id);
 		adminmodel.setStaffpassword(password);
 		
 		AdminService adminService= new AdminService();
+		
 String	result	=adminService.loginlogic(adminmodel);
 
 

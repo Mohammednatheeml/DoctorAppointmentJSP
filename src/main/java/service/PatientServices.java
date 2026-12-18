@@ -92,5 +92,37 @@ public class PatientServices {
 		
 		return response;
 	}
+	
+	
+	String updatedetails="update patienttable set  patientname=?,age=?,phoneno=?,problem=?,doctorname=?,"
+						+ "timing=? where token=?";
+	
+	public String updateappointment(Patientmodel patientmodel) {
+		String response=null;
+		try {
+			PreparedStatement ps=conn.prepareStatement(updatedetails);
+			ps.setString(1, patientmodel.getPatientname());
+			ps.setByte(2, patientmodel.getAge());
+			ps.setLong(3, patientmodel.getPhoneno());
+			ps.setString(4, patientmodel.getProblem());
+			ps.setString(5, patientmodel.getDoctorname());
+			ps.setString(6, patientmodel.getTiming());
+			ps.setInt(7, patientmodel.getToken());// old token
+			
+			
+	    int row = ps.executeUpdate(); //=> token =>1 or token=0
+	    if(row==1) {
+	    	response="Previous patient appointment is updated";
+	    }else {
+	    	response="patient token is not found";
+	    }
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			System.out.println(e.getMessage());
+			response=e.getMessage();
+		}
+		
+		return response;
+	}
 
 }

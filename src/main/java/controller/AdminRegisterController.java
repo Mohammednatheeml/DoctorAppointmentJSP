@@ -13,13 +13,15 @@ import service.AdminService;
 
 @WebServlet("/Adminregister")
 public class AdminRegisterController extends HttpServlet{
-	AdminService adminService= new AdminService();
+	
 	@Override
 	public void doPost(HttpServletRequest request,HttpServletResponse response) throws IOException {
 	String id=	 request.getParameter("id");// 1
 	String name=request.getParameter("name");//2
 	String role=request.getParameter("role");//3
 	String password=request.getParameter("password");//4=>jsp
+	
+	AdminService adminService= new AdminService();
 	Adminmodel adminmodel= new Adminmodel(id, name, role, password);//=>constructor
 	String result	=adminService.adminregisterlogic(adminmodel);
 	if(result.equals("Staff register successfull")) {
